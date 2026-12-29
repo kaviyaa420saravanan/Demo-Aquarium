@@ -5,6 +5,9 @@
 
 "use strict";
 
+const clamp = (value, minimum, maximum) =>
+  Math.max(minimum, Math.min(maximum, value));
+
 const CONFIG = {
   CANVAS_WIDTH: 960,
   CANVAS_HEIGHT: 540,
