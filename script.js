@@ -275,7 +275,7 @@ class Fish {
       if (Math.random() < dt * 0.6) {
         this.vy += (Math.random() - 0.5) * 30;
       }
-      this.vy = Math.max(-35, Math.min(35, this.vy));
+      this.vy = clamp(this.vy, -35, 35);
     }
 
     this.x += this.vx * dt;
