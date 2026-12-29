@@ -3,6 +3,8 @@
  * Pure HTML5 Canvas + CSS3 + Vanilla JavaScript (zero external dependencies).
  */
 
+"use strict";
+
 const CONFIG = {
   CANVAS_WIDTH: 960,
   CANVAS_HEIGHT: 540,
