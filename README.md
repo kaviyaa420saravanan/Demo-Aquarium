@@ -17,13 +17,14 @@ A 2D browser-based aquarium management game built with **HTML5 Canvas**, **CSS3*
 
 ## Controls
 
-- **Mouse**: Click anywhere inside the tank to drop food, or click HUD/menu buttons.
-- **Keyboard**:
-  - `F` or `Space`: Drop food
-  - `C`: Clean tank
-  - `B`: Buy fish
-  - `P` or `Escape`: Pause / Resume
-  - `M`: Mute / Unmute sound & music
+| Input | Action |
+| --- | --- |
+| Mouse | Click inside the tank to drop food or use the HUD/menu buttons |
+| `F` or `Space` | Drop food |
+| `C` | Clean the tank |
+| `B` | Buy a fish |
+| `P` or `Escape` | Pause or resume |
+| `M` | Mute or unmute sound and music |
 
 ## Project Structure
 
