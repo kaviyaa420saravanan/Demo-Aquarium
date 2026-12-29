@@ -774,7 +774,7 @@ class AquariumGame {
     }
 
     // Check level completion / victory targets
-    const targetScore = this.level === "easy" ? 100 : this.level === "normal" ? 250 : 450;
+    const targetScore = CONFIG.LEVEL_TARGETS[this.level] ?? CONFIG.LEVEL_TARGETS.easy;
     if (this.score >= targetScore && !this.gameOver) {
       this.gameOver = true;
       this.paused = true;
