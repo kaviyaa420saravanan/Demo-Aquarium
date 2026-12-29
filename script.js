@@ -21,6 +21,7 @@ const CONFIG = {
   CLEANLINESS_DECAY_PER_SEC: 0.55,
   STORAGE_KEY: "aquarium_keeper_save_v1",
   LEVEL_TARGETS: { easy: 100, normal: 250, hard: 450 },
+  MAX_WASTE_PARTICLES: 25,
 };
 
 const FISH_PALETTES = [
@@ -753,11 +754,11 @@ class AquariumGame {
 
     // Periodically spawn waste from fish + extra random waste in Level 2 (normal) & Level 3 (hard)
     const randomWasteChance = this.level === "normal" ? 0.65 : this.level === "hard" ? 1.0 : 0.15;
-    if (this.fish.length > 0 && Math.random() < dt * 0.25 * this.fish.length && this.waste.length < 25) {
+    if (this.fish.length > 0 && Math.random() < dt * 0.25 * this.fish.length && this.waste.length < CONFIG.MAX_WASTE_PARTICLES) {
       const f = this.fish[Math.floor(Math.random() * this.fish.length)];
       this.waste.push(new WasteParticle(f.x, f.y + 8));
     }
-    if (Math.random() < dt * randomWasteChance && this.waste.length < 25) {
+    if (Math.random() < dt * randomWasteChance && this.waste.length < CONFIG.MAX_WASTE_PARTICLES) {
       const rx = 40 + Math.random() * (this.canvas.width - 80);
       const ry = 60 + Math.random() * (this.canvas.height - CONFIG.SAND_HEIGHT - 100);
       this.waste.push(new WasteParticle(rx, ry));
