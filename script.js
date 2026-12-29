@@ -575,6 +575,9 @@ class AquariumGame {
     const resetGame = () => {
       this.coins = CONFIG.INITIAL_COINS;
       this.score = 0;
+      this.elapsedTime = 0;
+      this.lastTimestamp = 0;
+      this.tutorialStep = 0;
       this.fishHealth = 100;
       this.foodSupply = 100;
       this.cleanliness = 100;
