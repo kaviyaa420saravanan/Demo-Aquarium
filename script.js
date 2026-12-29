@@ -317,15 +317,6 @@ class Fish {
 
     const tailWag = Math.sin(this.tailPhase) * 4;
 
-    // Gentle bobbing + smooth swimming
-    const speedMag = Math.hypot(this.vx, this.vy);
-    this.tailPhase += dt * (6 + speedMag * 0.05);
-
-    // Smoothly turn around occasionally
-    if (!targetFood && Math.random() < dt * 0.18) {
-      this.vx = -this.vx;
-    }
-
     // Tail fin
     ctx.fillStyle = this.palette.fin;
     ctx.beginPath();
