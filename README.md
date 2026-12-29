@@ -39,6 +39,10 @@ aquarium-keeper/
     └── sounds/         # Optional custom sound assets
 ```
 
+## Browser Support
+
+Aquarium Keeper works in modern browsers that support HTML5 Canvas, Web Audio, and `localStorage`.
+
 ## How to Run Locally
 
 Open `index.html` directly in any modern web browser, or run a local static server:
