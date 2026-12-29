@@ -507,6 +507,10 @@ class AquariumGame {
 
     this.btnInstructions.addEventListener("click", () => {
       this.instructionsPanel.classList.toggle("hidden");
+      this.btnInstructions.setAttribute(
+        "aria-expanded",
+        String(!this.instructionsPanel.classList.contains("hidden"))
+      );
     });
 
     const decayByLevel = { easy: 0.4, normal: 0.75, hard: 1.25 };
