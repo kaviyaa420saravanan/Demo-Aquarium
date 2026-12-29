@@ -511,6 +511,15 @@ class AquariumGame {
     this.btnMute.addEventListener("click", toggleSound);
     this.btnMenuSound.addEventListener("click", toggleSound);
 
+    document.addEventListener("visibilitychange", () => {
+      if (document.hidden && !this.paused && !this.gameOver) {
+        this.paused = true;
+        this.pauseOverlay.classList.remove("hidden");
+        this.btnPause.setAttribute("aria-pressed", "true");
+        this.btnPause.textContent = "Resume";
+      }
+    });
+
     this.btnInstructions.addEventListener("click", () => {
       this.instructionsPanel.classList.toggle("hidden");
       this.btnInstructions.setAttribute(
