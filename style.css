@@ -41,6 +41,11 @@ body {
   padding: 16px;
 }
 
+::selection {
+  background: rgba(34, 211, 238, 0.35);
+  color: var(--text-main);
+}
+
 .app-container {
   width: 100%;
   max-width: 1020px;
