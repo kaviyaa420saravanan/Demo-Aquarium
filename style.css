@@ -22,6 +22,11 @@
   padding: 0;
 }
 
+:focus-visible {
+  outline: 3px solid var(--gold-warm);
+  outline-offset: 3px;
+}
+
 body {
   font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   background:
