@@ -20,6 +20,7 @@ const CONFIG = {
   MAX_FOOD: 25,
   CLEANLINESS_DECAY_PER_SEC: 0.55,
   STORAGE_KEY: "aquarium_keeper_save_v1",
+  LEVEL_TARGETS: { easy: 100, normal: 250, hard: 450 },
 };
 
 const FISH_PALETTES = [
