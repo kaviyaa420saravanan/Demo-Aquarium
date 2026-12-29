@@ -51,3 +51,7 @@ Open `index.html` directly in any modern web browser, or run a local static serv
 ```bash
 python -m http.server 8000
 ```
+
+## Saved Progress
+
+Unlocked levels and selected aquarium state are stored locally in the browser. Clearing site data resets the save.
